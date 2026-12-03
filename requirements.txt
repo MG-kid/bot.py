@@ -1,4 +1,4 @@
-aiogram==3.13.1
-requests
-python-telegram-bot
-pyrogram
+python-telegram-bot==21.6
+Pillow==10.4.0
+PyMuPDF==1.24.10
+
