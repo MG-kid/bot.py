@@ -1,1 +1,2 @@
-worker: python bot.py
+worker: python flbot.py
+
